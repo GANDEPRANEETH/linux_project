@@ -1,0 +1,6 @@
+=== Favorite Commands ===
+1) ls   - List files in a directory
+2) pwd  - Show current working directory
+3) cd   - Change directory
+4) cat  - Display contents of a file
+5) chmod - Change file permissions
